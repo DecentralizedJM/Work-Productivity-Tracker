@@ -1,0 +1,28 @@
+# Work Wins Tracker Configuration
+
+# Logseq settings
+logseq:
+  # Path to your Logseq graph folder (will be set during setup)
+  graph_path: ""
+  # Journal folder within Logseq (default is 'journals')
+  journal_folder: "journals"
+
+# Gemini AI settings
+gemini:
+  model: "gemini-2.0-flash-exp"
+  temperature: 0.7
+  
+# Report settings
+report:
+  output_folder: "reports"
+  format: "markdown"  # Options: markdown, json, html
+  
+  # Categories to extract from notes
+  categories:
+    - tasks_completed
+    - wins
+    - projects
+    - meetings
+    - learnings
+    - challenges
+    - goals
